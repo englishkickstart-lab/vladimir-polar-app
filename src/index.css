@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1A3A5C;
+  --color-primary-light: #2563EB;
+  --color-admin-bg: #F1F5F9;
+  --color-admin-text: #334155;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Recording pulse animation */
+@keyframes pulse-record {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-pulse-record {
+  animation: pulse-record 1.5s ease-in-out infinite;
+}
